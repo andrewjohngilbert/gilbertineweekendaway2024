@@ -1,9 +1,14 @@
+---
+title: "Gilbertine Weekend Away 2024: Hereford | Andrew Gilbert, University of Surrey"
+description: "Photos from the Gilbertine research group weekend away in Hereford in 2024, canoeing on the River Wye. Dr Andrew Gilbert, University of Surrey."
+---
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Image Gallery</title>
+    <title>Gilbertine Weekend Away 2024: Hereford | Andrew Gilbert, University of Surrey</title>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" rel="stylesheet">
     <style>
         body {
