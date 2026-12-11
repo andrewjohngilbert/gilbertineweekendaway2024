@@ -91,25 +91,25 @@
             </figure>
             <figure class="gallery-item">
                 <a href="images/IMG-20240712-WA0013.jpg" data-lightbox="gallery" data-title="Pretty view of Malvern Hills">
-                    <img src="images/IMG-20240712-WA0013.jpg" alt="Pretty view of Malvern Hills" loading="lazy">
+                    <img src="images/thumbs/IMG-20240712-WA0013.jpg" alt="Pretty view of Malvern Hills" loading="lazy">
                 </a>
                 <figcaption class="caption">Pretty view of Malvern Hills</figcaption>
             </figure>
             <figure class="gallery-item">
                 <a href="images/IMG-20240713-WA0001.jpg" data-lightbox="gallery" data-title="Canoeing on the River Wye">
-                    <img src="images/IMG-20240713-WA0001.jpg" alt="Canoeing on the River Wye" loading="lazy">
+                    <img src="images/thumbs/IMG-20240713-WA0001.jpg" alt="Canoeing on the River Wye" loading="lazy">
                 </a>
                 <figcaption class="caption">Canoeing on the River Wye</figcaption>
             </figure>
             <figure class="gallery-item">
                 <a href="images/IMG-20240713-WA0003.jpg" data-lightbox="gallery" data-title="The Group, with Sadegh and I after just capsizing">
-                    <img src="images/IMG-20240713-WA0003.jpg" alt="The Group, with Sadegh and I after just capsizing" loading="lazy">
+                    <img src="images/thumbs/IMG-20240713-WA0003.jpg" alt="The Group, with Sadegh and I after just capsizing" loading="lazy">
                 </a>
                 <figcaption class="caption">The Group, with Sadegh and I after just capsizing</figcaption>
             </figure>
             <figure class="gallery-item">
                 <a href="images/IMG-20240713-WA0004.jpg" data-lightbox="gallery" data-title="Ed and Xu">
-                    <img src="images/IMG-20240713-WA0004.jpg" alt="Ed and Xu" loading="lazy">
+                    <img src="images/thumbs/IMG-20240713-WA0004.jpg" alt="Ed and Xu" loading="lazy">
                 </a>
                 <figcaption class="caption">Ed and Xu</figcaption>
             </figure>
@@ -139,13 +139,13 @@
             </figure>
             <figure class="gallery-item">
                 <a href="images/PXL_20240713_195348632.MP.jpg" data-lightbox="gallery" data-title="Sadegh and Ed playing Pool">
-                    <img src="images/PXL_20240713_195348632.MP.jpg" alt="Sadegh and Ed playing Pool" loading="lazy">
+                    <img src="images/thumbs/PXL_20240713_195348632.MP.jpg" alt="Sadegh and Ed playing Pool" loading="lazy">
                 </a>
                 <figcaption class="caption">Sadegh and Ed playing Pool</figcaption>
             </figure>
             <figure class="gallery-item">
                 <a href="images/PXL_20240713_091408242.jpg" data-lightbox="gallery" data-title="Paddling">
-                    <img src="images/PXL_20240713_091408242.jpg" alt="Paddling" loading="lazy">
+                    <img src="images/thumbs/PXL_20240713_091408242.jpg" alt="Paddling" loading="lazy">
                 </a>
                 <figcaption class="caption">Paddling</figcaption>
             </figure>
@@ -163,13 +163,13 @@
             </figure>
             <figure class="gallery-item">
                 <a href="images/IMG-20240714-WA0000.jpg" data-lightbox="gallery" data-title="Treasure Trail in Hereford">
-                    <img src="images/IMG-20240714-WA0000.jpg" alt="Treasure Trail in Hereford" loading="lazy">
+                    <img src="images/thumbs/IMG-20240714-WA0000.jpg" alt="Treasure Trail in Hereford" loading="lazy">
                 </a>
                 <figcaption class="caption">Treasure Trail in Hereford</figcaption>
             </figure>
             <figure class="gallery-item">
                 <a href="images/IMG-20240714-WA0001.jpg" data-lightbox="gallery" data-title="Edgar and Xu">
-                    <img src="images/IMG-20240714-WA0001.jpg" alt="Edgar and Xu" loading="lazy">
+                    <img src="images/thumbs/IMG-20240714-WA0001.jpg" alt="Edgar and Xu" loading="lazy">
                 </a>
                 <figcaption class="caption">Edgar and Xu</figcaption>
             </figure>
